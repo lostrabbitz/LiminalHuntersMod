@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LiminalHuntersMod")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d653676eafcc96f590e5d08689fefde53e8c189")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a6490fccc2d70ddca6eecc64bb4b495e10537241")]
 [assembly: System.Reflection.AssemblyProductAttribute("LiminalHuntersMod")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LiminalHuntersMod")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

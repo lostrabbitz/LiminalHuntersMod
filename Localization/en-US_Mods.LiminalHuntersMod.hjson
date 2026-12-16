@@ -64,6 +64,24 @@ Items: {
 		DisplayName: Purified Innatus
 		Tooltip: ""
 	}
+
+	AcridSaddle: {
+		DisplayName: Caustic Collar
+		Tooltip:
+			'''
+			Transforms you into Acrid from Risk of Rain Returns.
+			Disables regular weapons and unlocks Acrid's abilities:
+			[Left Click] Festering Wounds
+			[Right Click] Corrosive Spit
+			[Shift] Caustic Sludge Leap
+			[Q] Epidemic				
+			'''
+	}
+}
+
+keybinds: {
+	"Acrid: Utility (Caustic Sludge).DisplayName": Acrid Utility (Caustic Sludge)
+	"Acrid: Special (Epidemic).DisplayName": Acrid Special (Epidemic)
 }
 
 Buffs: {
@@ -96,20 +114,42 @@ Buffs: {
 		DisplayName: Liminal Sickness Buff
 		Description: Mods.LiminalHuntersMod.Buffs.LiminalSicknessBuff.Description
 	}
+
+	AcridPoisonDebuff: {
+		DisplayName: Acrid Poison Debuff
+		Description: Mods.AcridMod.Buffs.AcridPoisonDebuff.Description
+	}
+
+	AcridMountBuff: {
+		DisplayName: Acrid Mount Buff
+		Description: Mods.AcridMod.Buffs.AcridMountBuff.Description
+	}
 }
 
 Projectiles: {
 	D20Projectile.DisplayName: D20 Projectile
 	PlatinumD1Projectile.DisplayName: D1 Projectile
+	AcridEpidemic.DisplayName: Acrid Epidemic
+	AcridSlash.DisplayName: Acrid Slash
+	AcridSludge.DisplayName: Acrid Sludge
+	AcridSpit.DisplayName: Acrid Spit
+	AcridAcidAura.DisplayName: Acrid Acid Aura
+	AcridLeapShockwave.DisplayName: Acrid Leap Shockwave
 }
 
 DamageClasses: {
 	ChanceDamageClass.DisplayName: chance damage
 	MirageDamageClass.DisplayName: mirage damage
+	MorpherDamageClass.DisplayName: morpher damage
 }
 
 NPCs.PlayerClone.DisplayName: Phantom
-Keybinds.LiminalAbility.DisplayName: Liminal Ability
+
+Keybinds: {
+	LiminalAbility.DisplayName: Liminal Ability
+	"Acrid: Utility (Caustic Sludge).DisplayName": Acrid:  Utility ( Caustic  Sludge)
+	"Acrid: Special (Epidemic).DisplayName": Acrid:  Special ( Epidemic)
+}
 
 Configs: {
 	InnatusConfig: {
