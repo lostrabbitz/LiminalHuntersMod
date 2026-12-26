@@ -1,140 +1,79 @@
-# This file will automatically update with entries for new content after a build and reload.
-# Please read https://github.com/tModLoader/tModLoader/wiki/Localization to learn more about localization and these files.
-
-Items: {
-	LiminalTest: {
-		DisplayName: Liminal Test
-		Tooltip:
-			'''
-			Template of an item
-			Replacing this tooltip is duty 
-			It's snowing on Mt.Fuji
-			'''
-	}
-
-	KylesLightsaber: {
-		DisplayName: Kyles Lightsaber
-		Tooltip: ""
-	}
-
-	KylesSaber: {
-		DisplayName: Kyles Saber
-		Tooltip: ""
-	}
-
-	D20: {
-		DisplayName: d20
-		Tooltip: ""
-	}
-
-	PlatinumD1: {
-		DisplayName: d1
-		Tooltip: ""
-	}
-
-	PhantomLance: {
-		DisplayName: Phantom Lance
-		Tooltip:
-			'''
-			Every hit has a 25% chance to summon a Player Clone
-			Right-click to Juxtapose: become invisible for 1 second. Clones converge on you
-			'''
-	}
-
-	MirageHelmet: {
-		DisplayName: Mirage Helmet
-		Tooltip: +2 max clones
-		SetBonus: Grants the Mirage buff
-	}
-
-	MirageBreastplate: {
-		DisplayName: Mirage Breastplate
-		Tooltip:
-			'''
-			+3 mirage damage
-			+1 second clone lifespan
-			'''
-	}
-
-	MirageLeggings: {
-		DisplayName: Mirage Leggings
-		Tooltip:
-			'''
-			+10 blocks dash distance
-			+15 dash damage
-			'''
-	}
-
-	DoppelLance: {
-		DisplayName: Doppel Lance
-		Tooltip: ""
-	}
-
-	PurifiedInnatus: {
-		DisplayName: Purified Innatus
-		Tooltip: ""
-	}
-}
-
-Buffs: {
-	MirageClassBuff: {
-		DisplayName: Mirage
-		Description: You feel like you're all and one. +4 mirage damage
-	}
-
-	MirageDashBuff: {
-		DisplayName: Phantom Dash
-		Description: Q ability ready
-	}
-
-	PhantomDodgeBuff: {
-		DisplayName: Phantom Dodge
-		Description: Dodge the next attack
-	}
-
-	JuxtaposeBuff: {
-		DisplayName: Juxtapose
-		Description: Right-click ability ready
-	}
-
-	InnatusChargedBuff: {
-		DisplayName: Innatus Charged Buff
-		Description: Mods.LiminalHuntersMod.Buffs.InnatusChargedBuff.Description
-	}
-
-	LiminalSicknessBuff: {
-		DisplayName: Liminal Sickness Buff
-		Description: Mods.LiminalHuntersMod.Buffs.LiminalSicknessBuff.Description
-	}
-}
-
-Projectiles: {
-	D20Projectile.DisplayName: D20 Projectile
-	PlatinumD1Projectile.DisplayName: D1 Projectile
-	KylesSaberParryVfx.DisplayName: Kyles Saber Parry Vfx
-}
-
-DamageClasses: {
-	ChanceDamageClass.DisplayName: chance damage
-	MirageDamageClass.DisplayName: mirage damage
-	CineticDamageClass.DisplayName: Cinetic Damage Class
-}
-
-NPCs.PlayerClone.DisplayName: Phantom
-Keybinds.LiminalAbility.DisplayName: Liminal Ability
-
-Configs: {
-	InnatusConfig: {
-		DisplayName: Innatus Config
-
-		BarFillColor: {
-			Label: Bar Fill Color
-			Tooltip: ""
+Mods: {
+	LiminalHuntersMod: {
+		DamageClasses: {
+			VectorDamageClass: {
+				DisplayName: vector damage
+			}
 		}
-
-		FireOverlayColor: {
-			Label: Fire Overlay Color
-			Tooltip: ""
+		Items: {
+			VectorSaber: {
+				DisplayName: Vector Saber
+				Tooltip:
+					'''
+					Every hit builds Vector Charge on the enemy. At 10 charge it detonates for 5x weapon damage as a critical hit.
+					Right click: Parry nearby enemies and projectiles
+					Press Q: Fire a Vector Wave that launches enemies
+					'''
+			}
+			VectorUniformCap: {
+				DisplayName: Vector Uniform Cap
+				Tooltip:
+					'''
+					+8% vector damage
+					+5% vector critical strike chance
+					'''
+				SetBonus:
+					'''
+					Vector Shove: enemies that touch you are launched toward your cursor (4s recharge)
+					Reversal (E): for 5s enemy projectiles seek enemies, and enemies that touch you hurt themselves every 0.3s and explode if they die
+					'''
+			}
+			VectorUniformJacket: {
+				DisplayName: Vector Uniform Jacket
+				Tooltip: +8% vector damage
+			}
+			VectorUniformTrousers: {
+				DisplayName: Vector Uniform Trousers
+				Tooltip:
+					'''
+					+6% vector attack speed
+					+8% movement speed
+					'''
+			}
+		}
+		Buffs: {
+			VectorCharge: {
+				DisplayName: Vector Charge
+				Description: At 10 charge, takes a massive critical impact
+			}
+			VectorUltimate: {
+				DisplayName: Reversal
+				Description: Projectiles are reversed and touching enemies hurt themselves
+			}
+			VectorUltCooldown: {
+				DisplayName: Reversal Recharging
+				Description: The ultimate is not ready
+			}
+			VectorShoveCooldown: {
+				DisplayName: Vector Shove Recharging
+				Description: The passive shove is not ready
+			}
+		}
+		Projectiles: {
+			VectorWave: {
+				DisplayName: Vector Wave
+			}
+			ParryEffect: {
+				DisplayName: Parry Effect
+			}
+		}
+		Keybinds: {
+			VectorProjectile: {
+				DisplayName: Vector Projectile
+			}
+			VectorUltimate: {
+				DisplayName: Vector Uniform Ultimate
+			}
 		}
 	}
 }
